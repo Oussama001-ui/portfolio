@@ -47,21 +47,11 @@ export function Contact() {
     {
       icon: Linkedin,
       label: 'LinkedIn',
-      value: 'https://www.linkedin.com/in/oussama-hatoch-0b282325b/',
-      href: '#',
+      value: 'oussama hatoch',
+      href: 'https://www.linkedin.com/in/oussama-hatoch-0b282325b/',
     },
-    {
-      icon: Mail,
-      label: 'Fiverr',
-      value: 'fiverr.com/yourprofile',
-      href: '#',
-    },
-    {
-      icon: Mail,
-      label: 'Upwork',
-      value: 'upwork.com/yourprofile',
-      href: '#',
-    },
+   
+  
   ]
 
   const containerVariants = {
